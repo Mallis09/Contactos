@@ -1,0 +1,29 @@
+    a {
+    text-decoration: none;
+    color: rgb(233, 230, 230);
+    background-color: rgb(231, 21, 186);
+}
+
+li {
+    border:solid white;
+    background-color: rgb(231, 31, 181);
+    height: 23px;
+    width: 120px;
+    text-align: center;
+    list-style: none;
+}
+
+a:visited{
+    color: rgba(0, 62, 0, 0.992);
+}
+
+li:hover a{
+    text-decoration: underline;
+    color: rgb(15, 15, 15);
+    background-color: rgb(230, 16, 134);
+}
+
+li:hover{
+    background-color: rgb(230, 15, 140);
+    border: rgb(55, 97, 177) solid;
+}

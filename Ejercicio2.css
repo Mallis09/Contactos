@@ -1,0 +1,43 @@
+#color1{
+    color: teal;
+}
+
+#color2{
+    color: red;
+}
+
+#color3{
+    color: blue;
+}
+
+#color4{
+    color: orange;
+}
+
+#color5{
+    color: purple;
+}
+
+#color6{
+    color: olive;
+}
+
+#color7{
+    color: fuchsia;
+}
+
+#color8{
+    color: green;
+}
+
+.red {
+    background-color: rgb(22, 191, 221);
+}
+
+.green {
+    background-color: rgb(15, 233, 142);
+}
+
+.blue{
+    background-color: rgb(16, 223, 109);
+}
